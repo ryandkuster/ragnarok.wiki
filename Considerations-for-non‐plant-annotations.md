@@ -1,3 +1,13 @@
+# Overview
+
+While RAGNAROK was designed for plant annotation, some users may want to apply it to other taxa. In short, if you choose to do so, the following parameters will *need to be modified for your organism*.
+- --scoring
+- --homology
+- --lineage
+- --subseq_len
+- --entap_run
+
+
 ## Mikado
 
 You'll need to provide the closest scoring file possible for the `--scoring` parameter, selecting from the existing Mikado [scoring files](https://github.com/EI-CoreBioinformatics/mikado/tree/master/Mikado/configuration/scoring_files).
