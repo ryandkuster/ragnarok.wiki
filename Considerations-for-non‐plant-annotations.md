@@ -1,6 +1,21 @@
+## Helixer
+
+You'll need to find an existing helixer model fit to your organism. An updated list can be found at
+[Zenodo](https://zenodo.org/records/10836346). Use the full link to the file, for example:
+
+```
+--lineage https://zenodo.org/records/10836346/files/invertebrate_v0.3_a_0600.h5
+```
+
+Additionally, check the [helixer documentation]() for the best setting for the "subsequence-length" parameter. For example, in insect one might use:
+
+```
+--subseq_len 213840
+```
+
 ## EnTAP
 
-You'll want to consider the contents of your entap_run file. For example, to annotate insects, the default `assets/template_entap_run.params` will not work to your favor:
+You'll want to consider the contents of your `--entap_run` file. For example, to annotate insects, the default `assets/template_entap_run.params` will be suboptimal based on both database and contam:
 
 ```
 database=uniprot_sprot, refseq_plant
