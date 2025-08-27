@@ -62,6 +62,8 @@ BUSCO supports many taxonomic groups at varying levels. Check out the [BUSCO arc
 apptainer exec docker://quay.io/biocontainers/busco:5.8.2--pyhdfd78af_0 busco --list-datasets
 ```
 
+A list of dbs as of 2025-08-27 are available for convenience in `assets/list_of_busco_dbs.txt`.
+
 To continue with an insect example:
 
 ```
