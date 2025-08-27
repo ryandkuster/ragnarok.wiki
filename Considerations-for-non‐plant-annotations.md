@@ -6,6 +6,7 @@ While RAGNAROK was designed for plant annotation, some users may want to apply i
 - --lineage
 - --subseq_len
 - --entap_run
+- --busco_db
 
 
 ## Mikado
@@ -52,3 +53,18 @@ For example, with insect a `.params` file might be:
 database=uniprot_sprot, refseq_invertebrate
 contam=fungi,bacteria
 ```
+
+## BUSCO
+
+BUSCO supports many taxonomic groups at varying levels. Check out the [BUSCO archive](https://busco-archive.ezlab.org/data/lineages/) or run the following to see a comprehensive list:
+
+```
+apptainer exec docker://quay.io/biocontainers/busco:5.8.2--pyhdfd78af_0 busco --list-datasets
+```
+
+To continue with an insect example:
+
+```
+--busco_db insecta_odb12
+```
+
