@@ -12,6 +12,6 @@ Choose your contaminant sources carefully, and be sure to use the existing EnTAP
 For example, with insect a `.params` file might be:
 
 ```
-database=uniprot_sprot, refseq_invertebrarte
+database=uniprot_sprot, refseq_invertebrate
 contam=fungi,bacteria
 ```
