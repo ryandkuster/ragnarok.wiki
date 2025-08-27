@@ -1,3 +1,15 @@
+## Mikado
+
+You'll need to provide the closest scoring file possible for the `--scoring` parameter, selecting from the existing Mikado [scoring files](https://github.com/EI-CoreBioinformatics/mikado/tree/master/Mikado/configuration/scoring_files).
+
+The `--homology` parameter is typically a vetted set of proteins for your organism. For example you may head over to [UniProt](https://www.uniprot.org) and download a reviewed fasta of SProt proteins.
+
+For example:
+
+```
+--homology uniprotkb_taxonomy_id_50557_AND_reviewe_2025_08_27.fasta.gz
+```
+
 ## Helixer
 
 You'll need to find an existing helixer model fit to your organism. An updated list can be found at
