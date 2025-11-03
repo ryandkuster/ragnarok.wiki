@@ -47,7 +47,7 @@ wget -O ref/uniprot_sprot.fasta.gz ftp://ftp.uniprot.org/pub/databases/uniprot/c
 gunzip ref/uniprot_sprot.fasta.gz
 ```
 
-Before running the config step of EnTAP, you'll want to first provide the full paths to the fasta files (unzipped) in your entap_run.params file. For example:
+Before running the config step of EnTAP, you'll want to first provide the full paths to the fasta files (uncompressed) in your entap_run.params file. For example:
 
 ```
 database=/path/to/fasta_a.fna, /path/to/fasta_b.fna
