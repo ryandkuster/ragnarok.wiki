@@ -7,9 +7,6 @@ Here are the steps to follow *outside of the pipeline* to prepare your database.
 First, you'll need a copy of the entap_config.ini and entap_run.params files. Simply copy the ragnarok templates from `assets` to your working directory and rename them.
 
 ```
-mkdir entap_db
-cd entap_db
-
 cp ~/nextflow/ragnarok/assets/template_entap* .
 mv template_entap_run.params entap_run.params
 mv template_entap_config.ini entap_config.ini
