@@ -13,3 +13,9 @@ Here are some common errors and general tips based on our experience:
 8. **Streamlining ENTAP**: It is advantageous (but not required) to pre-download the ENTAP database and pass the file path to Ragnarok via the `--entap_db` flag. For more information, see our tutorial here: https://github.com/ryandkuster/ragnarok/wiki/Setting-up-a-persistent-EnTAP-database
 
 
+### Tutorials:
+1. Installing Nextflow and Apptainer: https://github.com/ryandkuster/ragnarok/wiki/Installing-Nextflow-and-Apptainer
+2. Setting up a pre-downloaded ENTAP database: https://github.com/ryandkuster/ragnarok/wiki/Setting-up-a-persistent-EnTAP-database
+3. Adapting Ragnarok for non-plant-usage*: https://github.com/ryandkuster/ragnarok/wiki/Considerations-for-non%E2%80%90plant-annotations
+
+*_Please note that Ragnarok remains unvetted on non-plant organisms. If you choose to use Ragnarok for non-plants, please proceed with caution!_
