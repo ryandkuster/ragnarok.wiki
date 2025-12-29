@@ -2,8 +2,6 @@
 
 _Disclaimer: Ragnarok is under active development, so please report bug in the issues tab! We also welcome suggested improvements to the pipeline and its documentation!_
 
-Here are some common errors and general tips based on user experience:
-
 | Topic | Details |
 | :--- | :--- |
 | **Stringtie data limits** | On our servers, Stringtie tends to perform best under ~350Gb of input RNAseq. If you exceed this amount, we expect that it will take greater than 24 hours to run, so please plan accordingly. |
