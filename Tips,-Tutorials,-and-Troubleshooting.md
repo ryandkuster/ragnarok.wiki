@@ -2,7 +2,7 @@
 
 _Disclaimer: Ragnarok is under active development, so please report bug in the issues tab! We also welcome suggested improvements to the pipeline and its documentation!_
 
-| Topic | Details |
+| **Topic** | **Details** |
 | :--- | :--- |
 | **Stringtie data limits** | On our servers, Stringtie tends to perform best under ~350Gb of input RNAseq. If you exceed this amount, we expect that it will take greater than 24 hours to run, so please plan accordingly. |
 | **Managing the `work` directory** | Nextflow will produce a very large work directory in your results directory. Once you feel confident in your final results, we recommend removing the `work` directories. Do NOT remove your `work` directories until you are certain that you will not want to re-run the pipeline using Nextflow's `resume` functionality. |
