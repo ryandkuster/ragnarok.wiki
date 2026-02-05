@@ -33,3 +33,51 @@ echo      "=== Check for helixer_post_bin ==="
 echo      "=================================="
 singularity exec --nv docker://gglyptodon/helixer-docker:helixer_v0.3.4_cuda_12.2.2-cudnn8 which helixer_post_bin || echo "helixer_post_bin not found in PATH"
 ```
+
+
+If all goes well, you should see an output similar to the following:
+```{bash}
+==================================
+===          Host GPU          ===
+==================================
+Thu Feb  5 12:35:13 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 560.35.05              Driver Version: 560.35.05      CUDA Version: 12.6     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100S-PCIE-32GB          On  |   00000000:AF:00.0 Off |                    0 |
+| N/A   26C    P0             24W /  250W |       1MiB /  32768MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+==================================
+===       Container CUDA       ===
+==================================
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2023 NVIDIA Corporation
+Built on Tue_Aug_15_22:02:13_PDT_2023
+Cuda compilation tools, release 12.2, V12.2.140
+Build cuda_12.2.r12.2/compiler.33191640_0
+
+==================================
+=== Container TF GPU Detection ===
+==================================
+TF version: 2.15.1
+GPUs detected: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+
+==================================
+=== Check for helixer_post_bin ===
+==================================
+/home/helixer_user/bin/helixer_post_bin
+```
