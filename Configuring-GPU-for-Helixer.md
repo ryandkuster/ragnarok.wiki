@@ -7,7 +7,7 @@ To run RAGNAROK using the slurm profile, modify `conf/slurm_custom.conf` and be 
 Before committing to a full RAGNAROK run, you may consider the following sanity-check for your system:
 
 ```{bash}
-#!/bin/bash
+#!/usr/bin/env bash
 
 <you sbatch header info with specified gres goes here if using slurm>
 
