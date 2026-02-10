@@ -1,7 +1,7 @@
 Welcome to the ragnarok wiki!
 
-- [[Considerations for non‐plant annotations]]
 - [[Installing Nextflow and Apptainer]]
+- [[Considerations for non‐plant annotations]]
 - [[Setting up a persistent EnTAP database]]
-- [[Tips, Tutorials, and Troubleshooting]]
 - [[Configuring GPU for Helixer]]
+- [[Tips, Tutorials, and Troubleshooting]]
