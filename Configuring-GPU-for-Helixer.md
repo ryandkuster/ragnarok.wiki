@@ -1,4 +1,4 @@
-# Configuring GPU for Helixer
+## Option 1: Configuring GPU for Helixer
 
 By default, your GPU architecture may not be compatible with Helixer. Please see [Helixer documentation](https://github.com/usadellab/Helixer?tab=readme-ov-file#GPU-requirements) on the GPU requirements.
 
@@ -80,4 +80,15 @@ GPUs detected: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')
 === Check for helixer_post_bin ===
 ==================================
 /home/helixer_user/bin/helixer_post_bin
+```
+
+## Option 2: Run Helixer outside of the pipeline
+
+If Helixer fails to run in CPU mode, an alternative option is to run helixer on a GPU partition, then use the output gff3 file as input to RAGNAROK and provide the `--skip_hx` flag. To do this, the "hx" line in the `--design` file will need the first column to provide a full path to the gff3 file from helixer (these are typically left blank in the tsv).
+
+```
+/path/to/helixer.gff3	hx	True		False	False
+	st	True	1	False	True
+	tr	False	-0.5	False	False
+	mp	True	1	False	False
 ```
