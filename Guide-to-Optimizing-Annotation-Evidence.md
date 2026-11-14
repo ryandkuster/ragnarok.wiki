@@ -1,4 +1,4 @@
-## An introductory guide to annotation evidence in Ragnarok
+## An introductory guide to optimizing annotation evidence in Ragnarok
 
 In edge cases, Ragnarok errs toward sensitivity when identifying and retaining candidate gene models. The authors philosophy for gene annotation is that a few false positives are preferable to false negatives. Fundamentally, Ragnarok is designed to integrate RNA, protein, and ab initio gene annotations to produce more complete annotations. However, ragnarok also has many ways to fine tune add additional annotation evidence.
 
