@@ -1,6 +1,6 @@
 ## Custom Evidence Weighting Explanation and Tutorial
 
-So you want to add more evidence to your genome annotations! Here's how to configure a mikado2 transcript selection weighting file.
+#### So you want to add more evidence to your genome annotations! Here's how to configure a Mikado2 transcript selection weighting file to prioritize specific types of annotation evidence on a tool-by-tool basis. Ragnarok has several options for tuning transcript model scoring, but this section focuses on the TSV parsed via the `--design` flag.
 
 From our [Guide to Optimizing Annotation Evidence](https://github.com/ryandkuster/ragnarok/wiki/Guide-to-Optimizing-Annotation-Evidence):
 
