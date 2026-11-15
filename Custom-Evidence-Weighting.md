@@ -5,7 +5,9 @@ So you want to add more evidence to your genome annotations! Here's how to confi
 From our [Guide to Optimizing Annotation Evidence](https://github.com/ryandkuster/ragnarok/wiki/Guide-to-Optimizing-Annotation-Evidence):
 
 > This TSV file allows you to adjust the weights of your lines of extrinsic evidence during mikado transcript selection.These weights are applied statically AFTER mikado's scoring algorithm.
+
 > By default, we heavily upweight RNAseq and protein evidence over helixer's ab initio annotations, and we only consider RNAseq evidence as "reference-level".
+
 > The net effect of our default evidence weighting strategy is that sites with extrinsic-evidence-based transcript models (RNA and protein evidence) will be selected when in competition with ab initio prediction from Helixer. Thus, a helixer model must drastically outperform extrinsic-evidence-based transcript models to be selected. Sites with ONLY ab initio annotations will naturally be represented solely by those gene models. 
 
 ### Required Aliases for running Ragnarok in Consensus Mode
