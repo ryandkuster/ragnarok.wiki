@@ -1,4 +1,4 @@
-Welcome to the ragnarok wiki!
+Welcome to the Ragnarok wiki! Below, you will find various tutorials and help pages to help you on your genome annotation journeys!
 
 - [[Installing Nextflow and Apptainer]]
 - [[Considerations for non‐plant annotations]]
