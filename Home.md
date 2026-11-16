@@ -5,3 +5,5 @@ Welcome to the ragnarok wiki!
 - [[Setting up a persistent EnTAP database]]
 - [[Configuring GPU for Helixer]]
 - [[Tips, Tutorials, and Troubleshooting]]
+- [[Guide to Optimizing Annotation Evidence]]
+- [[Custom Evidence Weighting]]
